@@ -43,6 +43,7 @@
 
 - [Sora](https://openai.com/sora) — OpenAI text-to-video
 - [Runway](https://runwayml.com) — Professional AI video generation
+- [ImagineClip](https://imagineclip.com) — AI video generator for avatar clips, stylized scenes, and social-ready videos from prompts, images, and effects
 - [Pika](https://pika.art) — Creative video generation
 - [HeyGen](https://heygen.com) — AI avatar videos
 - [Synthesia](https://synthesia.io) — Training and explainer videos
